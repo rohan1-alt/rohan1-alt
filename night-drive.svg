@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<title>Rohan Anand • Night drive</title>
+<style>
+@keyframes drive{to{stroke-dashoffset:-84}}
+@keyframes pulse{50%{opacity:.35}}
+@media (prefers-reduced-motion:no-preference){
+.lanes{animation:drive 1.8s linear infinite}
+.lights{animation:pulse 3s ease-in-out infinite}}
+</style>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#100f2b"/><stop offset=".43" stop-color="#603561"/><stop offset=".71" stop-color="#ff7957"/><stop offset="1" stop-color="#ffcd85"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#100e23"/><stop offset=".33" stop-color="#110f25" stop-opacity=".94"/><stop offset=".72" stop-color="#150f2a" stop-opacity="0"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffecaa"/><stop offset="1" stop-color="#ff785d"/></linearGradient>
+<pattern id="city" width="52" height="37" patternUnits="userSpaceOnUse"><path fill="#ffae78" d="M3 3h7v3H3zM14 3h6v3h-6zM33 14h5v3h-5zM3 25h5v3H3zM43 25h5v3h-5z"/></pattern>
+<clipPath id="frame"><rect width="1080" height="300" rx="18"/></clipPath>
+<path id="blocks" d="M420 223V163h70v-33h37v42h20v-26h25v-29h40v69h20v-24h18v-27h29v52h30v-20h23v12h38v19h69v-23h35v-33h26v32h15v-62h21V97h13v15h13v63h12v-42h41V70h49v52h30v105Z"/>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1080" height="300" fill="url(#sky)"/>
+<circle cx="805" cy="145" r="99" fill="#ff9155" opacity=".1"/>
+<circle cx="805" cy="145" r="78" fill="url(#sun)"/>
+<path stroke="#c05460" stroke-width="3" d="M723 142h169m-168 12h169m-168 14h169m-168 14h169"/>
+<path fill="#793858" d="M432 200l211-99 73 51 39-11 62 43 70-61 16 9 102-81 100 100v79H432"/>
+<use href="#blocks" fill="#271c3e"/><use href="#blocks" fill="url(#city)" opacity=".7"/>
+<path fill="#100f23" d="M0 180l798 31 282-27v116H0"/>
+<path fill="#30213e" d="M534 300l259-90h15l250 90"/>
+<path stroke="#ff8763" stroke-width="3" d="M507 300l285-90m300 90l-284-90"/>
+<path class="lanes" stroke="#ffe3ad" stroke-width="3" stroke-dasharray="22 20" d="M797 211L681 300M804 211l115 89"/>
+<path fill="#110d24" stroke="#ff896f" stroke-width="2" d="M753 258l3-17 9-4 10-14h50l10 14 9 4 3 17z"/>
+<path fill="#75405c" d="M770 237l8-11h44l8 11z"/>
+<path stroke="#ff464f" stroke-width="7" d="M760 246h23m34 0h23"/>
+<path stroke="#fff0b5" stroke-width="2" d="M760 246h23m34 0h23"/>
+<path class="lights" fill="#ff484b" opacity=".5" d="M763 262h17l-16 38h-31zm58 0h17l30 38h-31z"/>
+<rect width="1080" height="300" fill="url(#ink)"/>
+<path class="lights" stroke="#ffecbd" stroke-width="2" d="M601 45v12m-6-6h12m305-21v8m-4-4h8m-223 40h3m-170-45h3m448 29h3m-213-25h3m-115 4h3"/>
+<g font-family="monospace" fill="#ffb08b" font-size="18" letter-spacing="3">
+<text x="58" y="83">01 / @ROHAN1-ALT</text>
+<text x="58" y="170" font-family="Arial, sans-serif" font-size="78" font-weight="bold" letter-spacing="-4" fill="#fff3df">Rohan Anand</text>
+<text x="60" y="219" fill="#e2cee2" letter-spacing="1">Developer tools  /  Applied ML</text>
+</g></g></svg>
